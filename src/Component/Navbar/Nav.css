@@ -1,0 +1,337 @@
+@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-weight: bold;
+}
+
+li button {
+  border: 2px solid white;
+  background-color: orangered;
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.top {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  z-index: 1001;
+  background: #FFFBFB59;
+}
+
+.box1 {
+  position: absolute;
+  top: 25%;
+  left: 60%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.box1 span {
+  display: block;
+  font-family: "Island Moments", cursive;
+  font-size: 48px;
+  color: #0F3255;
+  line-height: 1.1;
+}
+
+.span1 {
+  position: relative;
+  left: 1%;
+}
+
+.span2 {
+  position: relative;
+  left: 2%;
+}
+
+.box2 {
+  position: absolute;
+  top: 45%;
+  left: 60%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 30px;
+  background-image: url("Film.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.t {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  transform: translateX(-50%);
+  width: 405px;
+  text-align: center;
+}
+
+.t span {
+  display: block;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  color: #333;
+  line-height: 1;
+  margin-bottom: 1px;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 80px;
+  height: 4px;
+  background-color: #FDD0C1;
+  border-radius: 2px;
+}
+
+@media (max-width: 1024px) {
+  .images {
+    left: 10%;
+    width: 250px;
+    height: 250px;
+  }
+
+  .box1 {
+    left: 55%;
+  }
+
+  .box1 span {
+    font-size: 42px;
+  }
+
+  .box2 {
+    left: 55%;
+  }
+
+  .t {
+    left: 55%;
+    width: 350px;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .top {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    align-self: flex-end;
+  }
+
+  .top img {
+    position: relative;
+    right: auto;
+    top: auto;
+    margin-bottom: 0;
+  }
+
+  .images {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 200px;
+    height: 200px;
+    margin: 20px 0;
+  }
+
+  .box1 {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 20px 0;
+  }
+
+  .box1 span {
+    font-size: 36px;
+  }
+
+  .box2 {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 20px 0;
+  }
+
+  .t {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 90%;
+    max-width: 400px;
+    margin: 20px 0;
+  }
+
+  .bottom {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    margin: 20px 0;
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .icon-button img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .images {
+    width: 180px;
+    height: 180px;
+  }
+
+  .box1 span {
+    font-size: 32px;
+  }
+
+  .t span {
+    font-size: 14px;
+  }
+
+  .t {
+    width: 95%;
+  }
+}
+
+@media (max-width: 360px) {
+  .box1 span {
+    font-size: 28px;
+  }
+
+  .images {
+    width: 150px;
+    height: 150px;
+  }
+
+  .icon-button img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100vh;
+  background: #f4ebe8;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+  transition: right 0.3s ease;
+  z-index: 1000;
+  padding: 60px 20px 20px;
+}
+
+.navbar-open {
+  right: 0;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #333;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  color: #0F3255;
+}
+
+.navbar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.navbar nav li {
+  margin-bottom: 15px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #333;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 18px;
+  display: block;
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+  color: #0F3255;
+  background: #f5f5f5;
+  border-radius: 5px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.images,
+.box1,
+.box2,
+.t,
+.bottom {
+  z-index: 1;
+}
+
+.animated-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: inline-block;
+  padding: 0;
+  outline: none;
+  animation: bounce 2s infinite;
+}
+.bounce{
+    background-color: orangered;
+     animation: bounce 2s infinite;
+}
+
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
